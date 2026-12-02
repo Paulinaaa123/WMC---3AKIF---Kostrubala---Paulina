@@ -38,7 +38,7 @@ Eine Kursseite enthält im Browser-Tab den Titel „Webentwicklung“, im Hauptb
 
 - [ ] a) „Treffpunkt im Labor“ erscheint blau, weil die blaue Regel zuletzt steht.
 - [x] b) „Bitte Laptop mitbringen“ erscheint blau.
-- [ ] c) Beide Absätze werden vom Selektor `.info` erfasst.
+- [x] c) Beide Absätze werden vom Selektor `.info` erfasst.
 - [x] d) `.kurs .info` ist spezifischer als `.info`.
 
 ### 4. Was passiert beim Bedienen eines Links?
@@ -84,8 +84,8 @@ Ein Hinweis liegt auf einer weißen Seite. Für ihn gilt `background-color: rgba
 Die Wurzelschriftgröße beträgt `16px`. Für einen Button gilt `font-size: 1.25rem; padding: 0.5em;`.
 
 - [x] a) Die Schriftgröße des Buttons beträgt `20px`.
-- [x] b) Das Padding beträgt `8px` pro Seite.
-- [ ] c) Das Padding beträgt `10px` pro Seite.
+- [ ] b) Das Padding beträgt `8px` pro Seite.
+- [x] c) Das Padding beträgt `10px` pro Seite.
 - [ ] d) Verdoppelt sich die Wurzelschriftgröße, bleibt die Schrift des Buttons bei `20px`.
 
 ### 8. Wie breit ist die Infobox?
@@ -99,8 +99,8 @@ Die Wurzelschriftgröße beträgt `16px`. Für einen Button gilt `font-size: 1.2
 }
 ```
 
-- [x] a) Zwischen den äußeren Rahmenkanten misst die Box `268px`.
-- [ ] b) Zwischen den äußeren Rahmenkanten misst die Box `240px`.
+- [ ] a) Zwischen den äußeren Rahmenkanten misst die Box `268px`.
+- [x] b) Zwischen den äußeren Rahmenkanten misst die Box `240px`.
 - [x] c) Für den Inhalt bleiben horizontal `212px`.
 - [x] d) Bei `box-sizing: content-box` würde die Box mit denselben Werten zwischen den äußeren Rahmenkanten `268px` messen.
 
